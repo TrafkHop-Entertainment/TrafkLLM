@@ -1,24 +1,37 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
 config_version=5
 
 [application]
-run/low_processor_mode=true
-run/max_fps=60
+
 config/name="TrafkLLM"
-run/main_scene="res://GodotScenes/Main.tscn"
+run/main_scene="res://Scenes/Main.tscn"
+config/features=PackedStringArray("4.8")
+run/max_fps=60
+run/low_processor_mode=true
 
 [autoload]
-Style="*res://SourceCode/Style.gd"
-Backend="*res://SourceCode/Backend.gd"
-Installer="*res://SourceCode/Install.gd"
+
+Style="*res://Code/Style.gd"
+Backend="*res://Code/Backend.gd"
+Installer="*res://Code/Install.gd"
 
 [display]
-window/size/mode=2
+
 window/size/viewport_width=1440
 window/size/viewport_height=810
+window/size/mode=2
 window/size/window_width_override=1440
 window/size/window_height_override=810
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
 [rendering]
+
 renderer/rendering_method="gl_compatibility"
