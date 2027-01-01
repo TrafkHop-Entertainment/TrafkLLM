@@ -1,0 +1,8 @@
+res://SourceCode/Backend.gd
+res://SourceCode/Chat.gd
+res://SourceCode/Main.gd
+res://SourceCode/Settings.gd
+res://SourceCode/Store.gd
+res://GodotScenes/Chat.tscn
+res://GodotScenes/Image.tscn
+res://GodotScenes/Store.tscn
